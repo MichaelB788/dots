@@ -1,6 +1,6 @@
 [user]
     name = Michael Barrientos
-    email = michaelbarrientos18@gmail.com
+    email = michaelbarrientos788@gmail.com
 
 [core]
     pager = delta
@@ -16,4 +16,4 @@
     conflictStyle = zdiff3
 
 [init]
-	defaultBranch = main
+    defaultBranch = main
