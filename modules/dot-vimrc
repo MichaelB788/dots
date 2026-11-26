@@ -1,0 +1,27 @@
+let mapleader = " "
+
+filetype plugin indent on
+syntax enable
+
+set noswapfile
+set incsearch
+set expandtab
+set smartindent
+set number
+set relativenumber
+set linebreak
+set splitright
+set splitbelow
+
+set clipboard=unnamedplus
+set backspace=indent,eol,start
+set textwidth=80
+set tabstop=2
+set shiftwidth=2 smarttab
+set scrolloff=8
+
+nnoremap <leader>tn <cmd>tabnew<cr>
+nnoremap <S-l> gt
+nnoremap <S-h> gT
+nnoremap <leader>e <cmd>Ex<CR> 
+nnoremap <leader>f <cmd>FZF<CR>
