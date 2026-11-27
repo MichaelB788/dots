@@ -133,11 +133,11 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [General]
-TerminalApplication=kitty
-TerminalService=kitty.desktop
 AccentColor=0,211,184
 ColorSchemeHash=27363f5706202c1c8261fbda7381ddaab8ad48f3
 LastUsedCustomAccentColor=0,211,184
+TerminalApplication=kitty
+TerminalService=kitty.desktop
 
 [KDE]
 LookAndFeelPackage=org.kde.breezedark.desktop
