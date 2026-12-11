@@ -75,7 +75,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 		end
 
 		if client.name == "clangd" then
-			map("n", "<leader>hh", "<cmd>LspClangdSwitchSourceHeader<cr>")
+			map("n", "<leader>h", "<cmd>LspClangdSwitchSourceHeader<cr>")
 		end
 	end,
 })
