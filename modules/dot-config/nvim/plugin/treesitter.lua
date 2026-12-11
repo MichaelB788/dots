@@ -1,9 +1,11 @@
 vim.pack.add({ "https://github.com/nvim-treesitter/nvim-treesitter" }, { confirm = false })
 
-require("nvim-treesitter").install({ "go", "c", "cpp", "rust" })
+local languages = { "go", "c", "cpp", "rust" }
+
+require("nvim-treesitter").install(languages)
 
 vim.api.nvim_create_autocmd("FileType", {
-	pattern = { "go", "c", "cpp", "rust" },
+	pattern = languages,
 	callback = function()
 		vim.treesitter.start()
 		vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"

@@ -11,32 +11,10 @@ local servers = {
 			"--clang-tidy",
 		},
 	},
-
-	rust_analyzer = {
-		settings = {
-			["rust-analyzer"] = {
-				check = { command = "clippy" },
-				cargo = { allFeatures = true },
-			},
-		},
-	},
-
-	pylsp = {
-		plugins = {
-			pycodestyle = { enabled = false },
-			mccabe = { enabled = false },
-			pyflakes = { enabled = false },
-			autopep8 = { enabled = false },
-			yapf = { enabled = false },
-			black = { enabled = false },
-			pylsp_black = { enabled = false },
-		},
-	},
-
+	rust_analyzer = {},
+	pylsp = {},
 	ruff = {},
-
-	bashls = { filetypes = { "sh", "bash" } },
-
+	bashls = {},
 	lua_ls = {
 		settings = {
 			Lua = {
@@ -78,30 +56,26 @@ vim.api.nvim_create_autocmd("LspAttach", {
 	group = vim.api.nvim_create_augroup("lsp-attach", { clear = true }),
 	callback = function(args)
 		local client = assert(vim.lsp.get_client_by_id(args.data.client_id))
-		local buf = args.buf
+		local bufnr = args.buf
 
-		local function map(lhs, rhs, mode)
-			vim.keymap.set(mode or "n", lhs, rhs, { buffer = buf })
+		local function map(mode, l, r, opts)
+			opts = opts or {}
+			opts.buffer = bufnr
+			vim.keymap.set(mode, l, r, opts)
 		end
 
-		map("gd", vim.lsp.buf.definition)
-		map("gD", vim.lsp.buf.declaration)
-		map("<leader>rn", vim.lsp.buf.rename)
-		map("<leader>ca", vim.lsp.buf.code_action, { "n", "v" })
-		map("<leader>ds", vim.lsp.buf.document_symbol)
+		map("n", "gd", vim.lsp.buf.definition)
+		map("n", "gD", vim.lsp.buf.declaration)
+		map("n", "<leader>rn", vim.lsp.buf.rename)
+		map("n", "<leader>ca", vim.lsp.buf.code_action)
+		map("n", "<leader>ds", vim.lsp.buf.document_symbol)
 
 		if client:supports_method("textDocument/implementation") then
-			map("gi", vim.lsp.buf.implementation)
+			map("n", "gi", vim.lsp.buf.implementation)
 		end
 
 		if client.name == "clangd" then
-			map("<leader>h", "<cmd>LspClangdSwitchSourceHeader<cr>")
-		end
-
-		if client:supports_method("textDocument/inlayHint") then
-			map("<leader>th", function()
-				vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled({ bufnr = buf }), { bufnr = buf })
-			end)
+			map("n", "<leader>hh", "<cmd>LspClangdSwitchSourceHeader<cr>")
 		end
 	end,
 })
