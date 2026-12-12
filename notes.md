@@ -1,5 +1,14 @@
 # notes
 
+## dark mode
+
+execute this once after install. this only effects gtk4+ applications.
+
+```bash
+gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+gsettings set org.gnome.desktop.interface gtk-theme 'Adwaita-dark'
+```
+
 ## virtualization
 
 ### fix external storage permissions
