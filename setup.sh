@@ -204,6 +204,8 @@ main() {
   cwd=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" >/dev/null && pwd)
   timestamp=$(date +%s)
 
+  mkdir -p "$HOME/.config/"
+
   install_packages
   install_extra_devel_tools
   add_user_to_groups
