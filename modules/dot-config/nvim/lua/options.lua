@@ -76,6 +76,8 @@ vim.o.softtabstop = 2
 vim.o.shiftwidth = 2
 vim.o.expandtab = true
 
+vim.o.signcolumn = "yes"
+
 -- Diagnostic Config
 --  See `:help vim.diagnostic.Opts`
 vim.diagnostic.config({
