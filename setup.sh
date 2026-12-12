@@ -26,6 +26,7 @@ install_packages() {
     mako
     playerctl
     polkit
+    polkit-gnome
     sway-contrib
     swaybg
     swayidle
