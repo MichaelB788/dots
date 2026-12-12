@@ -1,5 +1,24 @@
 # notes
 
+## tuigreet
+
+first, enable the `greetd` service
+
+```bash
+sudo systemctl enable greetd
+```
+
+next, configure `/etc/greetd/config.toml` and set `command` to use `tuigreet`
+
+```toml
+[terminal]
+vt = 1
+
+[default_session]
+command = "tuigreet --cmd sway"
+user = "greeter"
+```
+
 ## dark mode
 
 execute this once after install. this only effects gtk4+ applications.
