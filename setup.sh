@@ -14,6 +14,7 @@ install_packages() {
     noto-fonts
     noto-fonts-emoji
     ttf-liberation
+    otf-font-awesome
 
     # sway
     sway
@@ -34,6 +35,7 @@ install_packages() {
     xdg-desktop-portal-wlr
     xorg-xwayland
     greetd-tuigreet
+    pavucontrol
 
     # gui
     firefox
