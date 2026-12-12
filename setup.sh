@@ -5,7 +5,6 @@ set -euo pipefail
 install_packages() {
   local pacman_pkgs=(
     # system
-    flatpak
     pacman-contrib # tools for pacman
     reflector      # ranks arch linux mirrors
     fwupd          # allows updating firmware
@@ -16,15 +15,45 @@ install_packages() {
     noto-fonts-emoji
     ttf-liberation
 
+    # sway
+    sway
+    brightnessctl
+    foot
+    grim
+    waybar
+    libpulse
+    mako
+    playerctl
+    polkit
+    sway-contrib
+    swaybg
+    swayidle
+    swaylock
+    rofi
+    xdg-desktop-portal-gtk
+    xdg-desktop-portal-wlr
+    xorg-xwayland
+    greetd-tuigreet
+
     # gui
     firefox
     chromium
     wireshark-qt
-    zed
+    azote
 
-    # tui
-    neovim
-    lazygit
+    # code
+    code
+    bash-completion
+    x11-ssh-askpass
+
+    # thunar
+    thunar
+    catfish
+    gvfs
+    thunar-archive-plugin
+    thunar-media-tags-plugin
+    thunar-volman
+    tumbler
 
     # virt-manager
     virt-manager
@@ -34,36 +63,31 @@ install_packages() {
     dnsmasq
     iptables-nft
 
-    # kde apps
-    okular
-    filelight
-    spectacle
-    ktorrent
-
-    # ark
-    ark
-    7zip
-    unrar
-    unarchiver
-
-    # dolphin
-    dolphin
-    ffmpegthumbs
-    kdegraphics-thumbnailers
-    kio-admin
-    kompare
-
-    # partitionmanager
-    partitionmanager
-    kpmcore
+    # gparted
+    gparted
     bcachefs-tools
+    btrfs-progs
     dosfstools
-    e2fsprogs
     exfatprogs
     f2fs-tools
-    fatresize
+    gpart
+    jfsutils
+    mtools
+    nilfs-utils
     ntfsprogs
+    udftools
     xfsprogs
+    xorg-xhost
+
+    # neovim
+    neovim
+    python-pynvim
+    wl-clipboard
+
+    # tui
+    lazygit
+    lazydocker
+    btop
 
     # devel packages
     base-devel
@@ -94,7 +118,6 @@ install_packages() {
     zoxide
     starship
     git-delta
-    github-cli
     wl-clipboard
     fastfetch
     tree-sitter-cli
