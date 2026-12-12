@@ -1,2 +1,4 @@
-
 @theme "/usr/share/rofi/themes/Arc-Dark.rasi"
+configuration {
+  font: "JetBrainsMono Nerd Font 14";
+}

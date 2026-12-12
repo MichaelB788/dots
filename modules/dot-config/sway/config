@@ -58,7 +58,7 @@ set $down j
 set $up k
 set $right l
 set $term kitty
-set $menu "rofi -combi-modi window,drun,ssh,run -show combi -show-icons"
+set $menu "rofi -combi-modi window,drun,ssh,run -show combi"
 
 #
 # Key bindings
