@@ -36,6 +36,7 @@ install_packages() {
     xorg-xwayland
     greetd-tuigreet
     pavucontrol
+    gnome-themes-extra
 
     # gui
     firefox
