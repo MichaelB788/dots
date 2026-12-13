@@ -193,6 +193,11 @@ stow_dots() {
   stow --target="$HOME" --dir="$cwd" --dotfiles modules
 }
 
+download_wallpapers() {
+  local wallpapers=("https://w.wallhaven.cc/full/0p/wallhaven-0pv959.jpg")
+  wget -nc -P "$HOME/img" "${wallpapers[@]}"
+}
+
 main() {
   if ! command -v pacman >/dev/null; then
     echo "pacman not found"
@@ -216,6 +221,7 @@ main() {
   add_user_to_groups
   enable_daemons
   stow_dots
+  download_wallpapers
 }
 
 main
