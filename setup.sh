@@ -90,6 +90,7 @@ install_packages() {
     wl-clipboard
 
     # tui
+    vim
     lazygit
     lazydocker
     btop
