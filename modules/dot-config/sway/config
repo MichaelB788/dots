@@ -2,6 +2,7 @@
 # System stuff
 #
 
+# startup polkit agent
 exec --no-startup-id "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
 
 # Execute swaylock before swayidle
@@ -58,7 +59,7 @@ set $down j
 set $up k
 set $right l
 set $term kitty
-set $menu "rofi -combi-modi window,drun,ssh,run -show combi"
+set $menu "rofi -combi-modi drun,ssh,run -show combi"
 
 #
 # Key bindings
@@ -175,3 +176,6 @@ bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 bar {
   swaybar_command waybar
 }
+
+exec "dbus-update-activation-environment --systemd --all "
+exec "dbus-update-activation-environment --systemd XDG_CURRENT_DESKTOP=sway "
