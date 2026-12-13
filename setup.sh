@@ -58,6 +58,7 @@ install_packages() {
     thunar-media-tags-plugin
     thunar-volman
     tumbler
+    file-roller
 
     # virt-manager
     virt-manager
