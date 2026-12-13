@@ -58,7 +58,28 @@ install_packages() {
     thunar-media-tags-plugin
     thunar-volman
     tumbler
-    file-roller
+
+    # xarchiver
+    xarchiver
+    7zip
+    arj
+    binutils
+    bzip2
+    gzip
+    lhasa
+    lrzip
+    lz4
+    lzip
+    lzop
+    tar
+    arj
+    unarj
+    unrar
+    unzip
+    xdg-utils
+    xz
+    zip
+    zstd
 
     # virt-manager
     virt-manager
