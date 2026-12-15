@@ -22,3 +22,9 @@ vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>")
 -- Tabs
 vim.keymap.set("n", "<S-l>", "gt")
 vim.keymap.set("n", "<S-h>", "gT")
+
+-- vertical & horizontal size
+vim.keymap.set("n", "<right>", "<cmd>vertical resize -1<cr>")
+vim.keymap.set("n", "<left>", "<cmd>vertical resize +1<cr>")
+vim.keymap.set("n", "<up>", "<cmd>horizontal resize -1<cr>")
+vim.keymap.set("n", "<down>", "<cmd>horizontal resize +1<cr>")
