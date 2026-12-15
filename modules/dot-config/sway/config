@@ -23,8 +23,6 @@ exec swayidle -w before-sleep 'swaylock -f'
 # Output configuration
 #
 
-output DP-1 resolution 1600x900 position 0 0
-output HDMI-A-1 position 1600 0
 exec ~/.azotebg # use azote to set the wallpaper
 
 #
