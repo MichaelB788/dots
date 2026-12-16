@@ -216,7 +216,10 @@ stow_dots() {
 }
 
 download_wallpapers() {
-  local wallpapers=("https://w.wallhaven.cc/full/0p/wallhaven-0pv959.jpg")
+  local wallpapers=(
+    "https://w.wallhaven.cc/full/0p/wallhaven-0pv959.jpg"
+    "https://w.wallhaven.cc/full/8x/wallhaven-8xzxok.jpg"
+  )
   wget -nc -P "$HOME/img" "${wallpapers[@]}"
 }
 
