@@ -33,16 +33,11 @@ exec ~/.azotebg # use azote to set the wallpaper
 # Appearance
 #
 
-gaps inner 5
-smart_gaps on
-hide_edge_borders smart
-default_border pixel 1
-
-set $background #332b2b
 set $color_urgent #fb4934
 set $text_color #ffffff
-set $title_bg_unfocused #666666
-set $title_outline_active #0e844e
+set $background #203f31
+set $title_bg_unfocused #1e1e1e
+set $title_outline_active #165137
 set $title_outline_unfocused #332b2b
 
 # Colors:               Border                   Background          Text          Indicator             Child Border
