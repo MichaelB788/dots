@@ -19,7 +19,7 @@ install_packages() {
     # sway
     sway
     brightnessctl
-    kitty
+    foot
     grim
     waybar
     libpulse

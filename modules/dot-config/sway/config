@@ -60,7 +60,7 @@ set $left h
 set $down j
 set $up k
 set $right l
-set $term kitty
+set $term foot
 set $menu "rofi -combi-modi drun,ssh,run -show combi"
 
 #
