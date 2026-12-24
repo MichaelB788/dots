@@ -33,19 +33,16 @@ exec ~/.azotebg # use azote to set the wallpaper
 # Appearance
 #
 
-set $color_urgent #fb4934
-set $text_color #ffffff
-set $background #203f31
-set $title_bg_unfocused #1e1e1e
-set $title_outline_active #165137
-set $title_outline_unfocused #332b2b
+set $white #ffffff
+set $dark_gray #1e1e1e
+set $dark_green #013220
+set $red #c64747
 
-# Colors:               Border                   Background          Text          Indicator             Child Border
-client.background       $background
-client.focused          $title_outline_active    $background         $text_color   $title_outline_active $title_outline_active
-client.focused_inactive $title_outline_unfocused $background         $text_color   $text_color           $title_outline_unfocused
-client.unfocused        $title_outline_unfocused $title_bg_unfocused $text_color   $title_outline_active
-client.urgent           $color_urgent            $color_urgent       $color_urgent $color_urgent         $color_urgent
+# client.class          <border> <background> <text> <indicator> <child_border>
+client.focused          $dark_green $dark_green $white $dark_green $dark_green
+client.focused_inactive $dark_gray $dark_gray $white $dark_gray
+client.unfocused        $dark_gray $dark_gray $white $dark_gray
+client.urgent           $red $red $white $red $red
 
 #
 # Variables
